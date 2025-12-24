@@ -1,0 +1,84 @@
+#forlable{
+    font-family: 'Courier New', Courier;
+    font-size: large;
+    font-weight: bold;
+    padding: 10px;
+}
+#forcourse{
+    font-family: 'Courier New', Courier;
+    font-size: large;
+    font-weight: bold;
+}
+#myaddress{
+    font-family: 'Courier New', Courier;
+    display: grid;
+    width: 50%;
+    height:80px;
+
+}
+.mybutton{
+    padding-bottom: 20px;
+}
+#login{
+    background-color:green;
+    color: white;
+    padding: 15px 10px 15px 10px;
+    font-weight: bold;
+}
+#login:hover{
+    background-color: red;
+    cursor: pointer;
+}
+#submit{
+    background-color:green;
+    color:white;
+    padding: 15px 10px 15px 10px;
+    font-weight: bold;
+}
+#submit:hover{
+    background-color: red;
+    cursor: pointer;
+}
+#reset{
+    background-color: green;
+    color: white;
+    padding: 15px 10px 15px 10px;
+    font-weight: bold;
+
+}
+#reset:hover{
+    background-color: red;
+    cursor: pointer;
+}
+#myimg{
+    background-image: url(/static/images/school.avif);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 100%;
+    height: 100%;
+    display: grid;
+    padding:10% 10% 10% 10%;
+
+}
+body{
+    background-color:white;
+}
+
+#name{
+    background-color:white;
+}
+#name:hover{
+    background-color:white;
+    cursor:pointer;
+}
+#mobile{
+    background-color: white;
+    
+}
+#mobile:hover{
+    background-color: white;
+    cursor:pointer;
+}
+#gender{
+    background-color: blue;
+}

@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    
+    <script>
+        document.getElementById('login')
+        alert("Login sucessfully ")
+    </script>
+</head>
+<body>
+    <form method="POST">
+        <div hidden>
+            {% csrf_token %}
+        </div>
+        <div id="myimg">
+        </div>
+
+        <div id="forlable">
+            <label for="name">Name:</label>
+            <input type="text" name="name" id="name" style="width: 400px;" height="20px"><br><br>
+            <label for="email">Email :</label>
+            <input type="email" name="email" id="email" style="width: 400px;" height="20px"><br><br>
+            <label for="mobile">Mobile :</label>
+            <input type="number" name="mobile" id="mobile" style="width: 400px;" height="20px"><br><br>
+            <label for="gender">Gender :</label>
+            <input type="radio" name="gender" value="male">Male
+            <input type="radio" name="gender" value="female">female
+            <input type="radio" name="gender" value="others">others
+        
+        </div>
+        <div id="forcourse">
+            <label for="course">Course:</label>
+            <select name="course">
+                <option value="btech" name="course" id="btect" style="width: 400px;" height="20px">BTECH</option>
+                <option value="mca" name="course" id="mca"style="width: 400px;" height="20px">MCA</option>
+                <option value="mba" name="course" id="mba"style="width: 400px;" height="20px">MBA</option>
+            </select>
+        </div>
+        <div id="myaddress">
+            <label for="address">Address</label>
+            <textarea name="address"></textarea>
+        </div>
+        <div class="mybutton">
+        <input type="submit" value="Submit" id="submit"style="width: 200px;" height="20px" >
+        </div>
+        <div onclick="mybutton()">
+            <input type="button" value="Login" id="login"> <input type="reset" value="Reset" id="reset">
+        </div>
+
+    </form>
+    <hr>
+
+</body>
+</html>
